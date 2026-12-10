@@ -13,6 +13,9 @@ type:
 
 ## Properties check
 
+````markdown
+
+
 ```dataviewjs
 // Checks THIS note's properties (frontmatter) against one shared list.
 // Status is computed, so it can never be out of date with the values.
@@ -43,8 +46,11 @@ const ok = rows.filter((row) => row[2] === "✅").length;
 dv.paragraph(`${ok} of ${REQUIRED.length} properties documented`);
 dv.table(["Property", "Value", "Status"], rows);
 ```
+````
 
 ## Tasks
+
+````markdown
 
 ```dataviewjs
 // Progress of the checkboxes in THIS note, counted from the note's own task lines.
@@ -68,5 +74,7 @@ track.appendChild(fill);
 
 dv.container.append(label, track);
 ```
+
+````
 
 - [ ] 
